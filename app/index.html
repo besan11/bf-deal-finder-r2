@@ -1,0 +1,74 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>DealBeacon — 64 verified Black Friday deals, biggest savings first</title>
+<meta name="description" content="64 real Black Friday deals with verified prices, honest verdicts and cross-store comparisons. Every price checked Nov 27–28, 2026.">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<header class="masthead">
+  <div class="brand"><span class="mark">DB</span><div><h1>DealBeacon</h1><p>Real Black Friday deals, checked today — not inflated prices dressed up as bargains.</p></div></div>
+  <p class="dateline" id="checked-line">Black Friday 2026 · Friday, Nov 27 · Prices checked Nov 27–28, 2026 · Cyber Monday ends Nov 30</p>
+</header>
+
+<section class="stats" aria-label="Sale at a glance">
+  <div><strong id="stat-deals">64</strong><span>verified deals</span></div>
+  <div><strong id="stat-savings">$0</strong><span>total savings if you bought one of each</span></div>
+  <div><strong id="stat-stores">0</strong><span>stores checked</span></div>
+  <div><strong id="stat-lows">0</strong><span>verified all-time lows</span></div>
+</section>
+
+<section class="controls" aria-label="Search and filters">
+  <input id="search" type="search" placeholder="Try &quot;AirPods&quot;, &quot;OLED&quot;, &quot;vacuum&quot;…" aria-label="Search deals">
+  <select id="store-filter" aria-label="Filter by store"></select>
+  <select id="category-filter" aria-label="Filter by category"></select>
+  <select id="discount-filter" aria-label="Minimum discount">
+    <option value="0">Any discount</option>
+    <option value="25">25% off or more</option>
+    <option value="40">40% off or more</option>
+    <option value="50">50% off or more</option>
+  </select>
+  <select id="sort" aria-label="Sort deals">
+    <option value="savings">Biggest $ savings first</option>
+    <option value="best">Best deal first (score)</option>
+    <option value="discount">Biggest % off</option>
+    <option value="price-asc">Price: low to high</option>
+    <option value="price-desc">Price: high to low</option>
+  </select>
+</section>
+<div class="chips" id="chips" aria-label="Categories"></div>
+<p class="count" id="count-line">Showing 64 of 64 deals, best first.</p>
+
+<main class="grid" id="deal-grid" aria-label="Deals"></main>
+
+<section class="panel">
+  <h2>Top 5 biggest savings</h2>
+  <ol class="top-list" id="top-list"></ol>
+</section>
+
+<section class="panel" id="compare">
+  <p class="panel-note">Every price below was checked Nov 27–28, 2026 from the named sources. The starred price is the lowest of the three.</p>
+  <div class="table-wrap"><table class="compare">
+    <thead><tr><th scope="col">Product</th><th scope="col">Store 1</th><th scope="col">Store 2</th><th scope="col">Store 3</th></tr></thead>
+    <tbody id="compare-body"></tbody>
+  </table></div>
+</section>
+
+<section class="panel legend">
+  <h2>How to read a verdict</h2>
+  <ul>
+    <li><span class="pill pill-new-low">NEW LOW</span> — the named source itself calls this a lowest-ever, all-time-low or lowest-of-the-year price. Never claimed from the discount alone.</li>
+    <li><span class="pill pill-strong">STRONG</span> — 40% or more off the usual price.</li>
+    <li><span class="pill pill-good">GOOD</span> — 25% or more off.</li>
+    <li><span class="pill pill-fair">FAIR</span> — a real cut under 25%: still a deal, just not a headline one.</li>
+  </ul>
+  <p class="method">Every discount on this page is computed in code from the two prices, so it always adds up. A deal's source is the named roundup or retailer release that reported the price; the full source list is in SOURCES.md. Prices were checked Nov 27–28, 2026 and can change — the store link opens the store's own search for the exact product.</p>
+</section>
+
+<footer><p>DealBeacon · Black Friday 2026 · Prices checked Nov 27–28, 2026 · Sources: WIRED, CNN Underscored, 9to5Toys, Benzinga, USA Today, Best Buy release, Passionate Penny Pincher — full list in SOURCES.md.</p></footer>
+
+<script type="module" src="finder.js"></script>
+</body>
+</html>
